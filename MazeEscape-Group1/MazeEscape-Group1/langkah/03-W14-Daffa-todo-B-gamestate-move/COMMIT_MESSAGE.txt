@@ -1,0 +1,1 @@
+TODO B: implement GameState.move (langkah legal, hitung sekali, abaikan setelah menang)

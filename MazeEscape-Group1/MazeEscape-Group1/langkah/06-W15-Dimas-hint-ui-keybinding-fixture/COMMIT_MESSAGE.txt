@@ -1,0 +1,1 @@
+Integrasi Hint di MazeApp: pesan exit tak terjangkau, key H/R, fixture unreachable
