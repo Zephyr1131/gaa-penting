@@ -1,0 +1,1 @@
+Tambah .gitignore dan hapus file hasil compile (bin/, out/) dari repo

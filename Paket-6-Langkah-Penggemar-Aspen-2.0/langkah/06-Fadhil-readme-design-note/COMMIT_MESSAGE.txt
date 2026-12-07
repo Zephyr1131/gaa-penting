@@ -1,0 +1,1 @@
+Lengkapi README dan draf design note untuk submission final
